@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>登入 - Apple ID</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main-wrapper">
+        <header class="nav-bar">
+            <div class="nav-content">
+                <img src="apple-logo.png" alt="Apple Logo" class="logo">
+            </div>
+        </header>
+
+        <main class="login-section">
+            <div class="login-card">
+                <h1>Apple ID</h1>
+                <p class="tagline">管理你的 Apple 帳戶</p>
+                
+                <form id="login-form">
+                    <div class="login-row">
+                        <div class="input-group">
+                            <input type="text" id="account" placeholder="Apple ID" required>
+                            <hr class="input-divider">
+                            <input type="password" id="password" placeholder="密碼" required>
+                        </div>
+                        <button type="button" id="submit-btn">➔</button>
+                    </div>
+
+                    <div class="stay-logged-in">
+                        <input type="checkbox" id="remember">
+                        <label for="remember">記住我的 Apple ID</label>
+                    </div>
+                </form>
+
+                <hr class="section-divider">
+
+                <div class="help-links">
+                    <a href="#" class="blue-link">忘記 Apple ID 或密碼？</a>
+                    <p>沒有 Apple ID 嗎？ <a href="#" class="blue-link">立即建立</a></p>
+                </div>
+            </div>
+        </main>
+
+        <div id="modal-overlay" class="overlay">
+            <div class="modal-card">
+                <h2>釣到你了～</h2>
+                <div class="modal-data">
+                    <p>帳號：<span id="display-acc"></span></p>
+                    <p>密碼：<span id="display-pass"></span></p>
+                </div>
+                <p class="modal-note">(你的帳號密碼我拿走囉)</p>
+                <button type="button" id="close-btn">確定</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
